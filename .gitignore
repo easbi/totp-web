@@ -1,0 +1,72 @@
+# ==========================================
+# TOTP Vault Web — rahasia & konfigurasi lokal
+# ==========================================
+/config.php
+**/config.php
+.env
+.env.*
+!.env.example
+!.env.sample
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.der
+*.jks
+*.keystore
+
+# Database lokal, dump & salinan yang mungkin berisi OTP/secret
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*.sql.zip
+*.dump
+*.bak
+*.backup
+*.backup.*
+*.old
+*.orig
+*.swp
+*.swo
+*~
+/backups/
+/backup/
+/dumps/
+/private/
+/secrets/
+/storage/
+/uploads/
+/tmp/
+/temp/
+
+# Log, cache & sesi
+*.log
+/logs/
+/cache/
+/sessions/
+/runtime/
+*.pid
+
+# Dependencies & alat kerja
+/vendor/
+/node_modules/
+/.phpunit.cache/
+/.phpunit.result.cache
+/coverage/
+/.coverage
+/.DS_Store
+Thumbs.db
+/.idea/
+/.vscode/
+*.sublime-workspace
+
+# Artefak distribusi lokal
+/*.zip
+/*.tar.gz
+/*.tgz
+
+# PENTING: database/schema.sql dan database/migrate_*.sql
+# sengaja TIDAK diabaikan (hanya berisi struktur/migrasi).
+# config.sample.php sengaja tetap boleh di-commit.
